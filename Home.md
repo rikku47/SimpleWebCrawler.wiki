@@ -1,4 +1,4 @@
-#Welcome to the SimpleWebCrawler wiki!
+# Welcome to the SimpleWebCrawler wiki!
 
 ## About the project
 
